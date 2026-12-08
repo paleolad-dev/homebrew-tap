@@ -1,6 +1,6 @@
 cask "green-dotter" do
-  version "2.22.0"
-  sha256 "3ec479333c45c5a5881cb355f26267027ec62e9c3984809fb9c970dd959a5d04"
+  version "2.31.6"
+  sha256 "0d5caa7eb62fe955322255b63e530ee74fad2fef5d6b2e18392f8927d6fcf36a"
 
   url "https://pub-1b4deb96fb394e94b8475c2142a4fa88.r2.dev/updates/#{version}/macos-universal/green-dotter-macos.app.tar.gz"
   name "Green Dotter"
